@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body {
+      margin: 0;
+      background: #0C074E;
+      padding: 12px 10px;
+      font-family: "Segoe UI", Arial, sans-serif;
+      height: 100%;
+      box-sizing: border-box;
+    }
+
+    a {
+      display: flex;
+      align-items: center;
+      /* centraliza verticalmente */
+      justify-content: flex-start;
+      gap: 16px;
+      width: 100%;
+      color: white;
+      text-decoration: none;
+      font-size: 17px;
+      font-weight: 500;
+      padding: 18px 22px;
+      margin-bottom: 10px;
+      background: #0C074E;
+      border: 2px solid #ffffff;
+      border-radius: 16px;
+      transition: all 0.3s;
+      box-sizing: border-box;
+    }
+
+    a:hover {
+      background: #053970;
+      border-color: #ffffff66;
+    }
+
+    a.active {
+      background: #021D38;
+      border-color: #ffffff;
+      font-weight: 600;
+    }
+
+
+    .material-symbols-outlined {
+      font-size: 26px;
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      margin-bottom: -1px;
+    }
+  </style>
+
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+  <!-- JS atualizado: agora também funciona quando clica no header -->
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const links = document.querySelectorAll("a");
+
+      // Função para ativar o link correto
+      function ativarLink(href) {
+        links.forEach(l => l.classList.remove("active"));
+        const linkCorreto = [...links].find(l => l.getAttribute("href") === href);
+        if (linkCorreto) linkCorreto.classList.add("active");
+      }
+
+      // Ao clicar em qualquer link do menu
+      links.forEach(link => {
+        link.addEventListener("click", function (e) {
+          ativarLink(this.getAttribute("href"));
+        });
+      });
+
+      // Quando clicar no título do header (via evento do parent)
+      window.addEventListener("click", function (e) {
+        if (e.target.tagName === "A" && e.target.textContent.includes("Portal de Notícias")) {
+          ativarLink("conteudo_home.html");
+        }
+      });
+
+      // Página abre com "Início" ativo
+      ativarLink("conteudo_home.html");
+    });
+  </script>
+</head>
+
+<body>
+
+
+
+  <a href="tecnologia.html" target="iframe_conteudo">
+    <span class="material-symbols-outlined">
+      lightbulb
+    </span> Tecnologia
+  </a>
+
+  <a href="politica.html" target="iframe_conteudo">
+    <span class="material-symbols-outlined">account_balance</span> Política
+  </a>
+
+  <a href="esportes.html" target="iframe_conteudo">
+    <span class="material-symbols-outlined">sports_soccer</span> Esportes
+  </a>
+
+  <a href="entretenimento.html" target="iframe_conteudo">
+    <span class="material-symbols-outlined">theater_comedy</span> Entretenimento
+  </a>
+
+  <a href="saude.html" target="iframe_conteudo">
+    <span class="material-symbols-outlined">health_and_safety</span> Saúde
+  </a>
+
+  <a href="ciencia.html" target="iframe_conteudo">
+    <span class="material-symbols-outlined">science</span> Ciência
+  </a>
+
+  <a href="economia.html" target="iframe_conteudo">
+    <span class="material-symbols-outlined">paid</span> Economia
+  </a>
+
+  <a href="mundo.html" target="iframe_conteudo">
+    <span class="material-symbols-outlined">public</span> Mundo
+  </a>
+
+  <a href="cultura.html" target="iframe_conteudo">
+    <span class="material-symbols-outlined">palette</span> Cultura
+  </a>
+
+  <a href="alta.html" target="iframe_conteudo">
+    <span class="material-symbols-outlined">whatshot</span> Em Alta
+  </a>
+
+  <a href="cadastro.html" target="iframe_conteudo">
+    <span class="material-symbols-outlined">person_add</span> Cadastro
+  </a>
+
+</body>
+
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal de Notícias</title>
+    <style>
+       
+        html, body {
+            margin: 0 !important;
+            padding: 0 !important;
+            height: 100%;
+            overflow: hidden;
+        }
+
+
+        iframe[src="header.html"] {
+            width: 100%;
+            height: 90px;
+            border: none;
+            display: block;
+        }
+
+        iframe[src="menu.html"] {
+            width: 18%;
+            height: calc(100vh - 90px); 
+            border: none;
+            float: left;
+            display: block;
+        }
+
+
+        iframe[name="iframe_conteudo"] {
+            width: 82%;
+            height: calc(100vh - 90px);
+            border: none;
+            float: left;
+            display: block;
+        }
+
+
+        #rodape-fixo {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 35px;
+            background: gray;
+            border: none;
+            z-index: 999;
+        }
+    </style>
+</head>
+<body>
+
+  <iframe src="header.html" frameborder="0" scrolling="no"></iframe>
+    <iframe src="menu.html"></iframe>
+    <iframe src="conteudo_home.html" name="iframe_conteudo"></iframe>
+    <iframe id="rodape-fixo" src="footer.html"></iframe>
+
+</body>
+</html>

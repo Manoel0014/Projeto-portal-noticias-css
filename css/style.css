@@ -1,0 +1,164 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background: #1a2b4c;
+    color: white;
+    padding: 1rem 2rem;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 1.8rem;
+}
+
+.search-bar input {
+    padding: 0.6rem 1rem;
+    width: 300px;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+.container {
+    display: flex;
+    max-width: 1200px;
+    margin: 100px auto 0;
+    padding: 20px;
+    gap: 20px;
+}
+
+.sidebar {
+    width: 250px;
+    background: #1a2b4c;
+    padding: 2rem 1rem;
+    position: fixed;
+    height: calc(100vh - 80px);
+    overflow-y: auto;
+    top: 80px;
+    left: 0;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 4px;
+    margin-bottom: 5px;
+    transition: 0.3s;
+}
+
+.sidebar a:hover, .sidebar a.active {
+    background: #1e3a6d;
+}
+
+.main-content {
+    flex: 1;
+    margin-left: 270px;
+    padding: 20px;
+}
+
+.news-card {
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+}
+
+.news-card h2 {
+    background: #333;
+    color: white;
+    padding: 1rem;
+    font-size: 1.6rem;
+}
+
+.news-card p {
+    padding: 1.5rem;
+    text-align: justify;
+    color: #444;
+}
+
+footer {
+    background: #1a2b4c;
+    color: white;
+    text-align: center;
+    padding: 2rem;
+    margin-top: 50px;
+}
+
+.form-cadastro {
+    background: white;
+    padding: 2rem;
+    border-radius: 8px;
+    max-width: 500px;
+    margin: 0 auto;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.form-cadastro input, .form-cadastro select {
+    width: 100%;
+    padding: 0.8rem;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.form-cadastro button {
+    background: #1a2b4c;
+    color: white;
+    border: none;
+    padding: 1rem 2rem;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 1.1rem;
+}
+
+.form-cadastro button:hover {
+    background: #15243b;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        padding: 10px;
+    }
+    .sidebar {
+        position: static;
+        width: 100%;
+        height: auto;
+        display: flex;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+    .main-content {
+        margin-left: 0;
+    }
+    .search-bar input {
+        width: 200px;
+    }
+}

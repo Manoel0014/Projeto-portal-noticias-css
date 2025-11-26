@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body {
+      margin: 0;
+      background: #09053C;
+      color: white;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      height: 90px;
+      box-sizing: border-box;
+      display: flex;
+      align-items: center;
+    }
+
+    .header-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      width: 100%;
+      padding: 0 30px;
+      box-sizing: border-box;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 28px;
+      font-weight: bold;
+    }
+
+    h1 a {
+      color: white;
+      text-decoration: none;
+    }
+
+    input {
+      padding: 14px 20px;
+      width: 340px;
+      max-width: 100%;
+      border: none;
+      border-radius: 20px;
+      font-size: 16px;
+      outline: none;
+      background: white;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+      transition: 0.3s;
+    }
+
+    input:focus {
+      box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+      transform: scale(1.02);
+    }
+
+    input::placeholder {
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header-content">
+
+    <h1><a href="conteudo_home.html" target="iframe_conteudo">Portal de Notícias</a></h1>
+    <input type="text" placeholder="Buscar Notícias...">
+  </div>
+
+</body>
+</html>
